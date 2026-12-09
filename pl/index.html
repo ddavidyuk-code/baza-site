@@ -52,6 +52,40 @@ body{margin:0;background:#0B0B0B}a{color:#EDEDED}a:hover{color:#9A9A9A}
 .ol{color:transparent;-webkit-text-stroke:1.5px #EDEDED}
 .row{background:linear-gradient(#EDEDED,#EDEDED) no-repeat left/0% 100%;transition:background-size .5s cubic-bezier(.2,.7,.2,1),color .3s}.row:hover{background-size:100% 100%;color:#0B0B0B}.row:hover p{color:#0B0B0B!important}
 .btn{transition:transform .25s}.btn:hover{transform:rotate(-2deg) scale(1.04)}
+
+@media (max-width:640px){
+ header{padding:14px 18px!important;gap:10px 16px!important;display:grid!important;grid-template-columns:1fr auto;align-items:center}
+ header>div:first-child{font-size:24px!important}
+ .hdr-r{gap:12px!important;justify-self:end}
+ .hdr-r .st{display:none!important}
+ .mnav{grid-column:1/-1;order:3;gap:0!important;justify-content:space-between;border-top:1px solid #262626;padding-top:10px;font-size:13px!important}
+ .hero{padding:18px 0 8px!important}
+ .hero h1>div,.hero>div>div{font-size:64px!important;gap:20px!important}
+ .ol{-webkit-text-stroke:1px #EDEDED}
+ .intro{padding:18px 18px 44px!important;gap:22px!important;grid-template-columns:1fr!important}
+ .intro p{font-size:17px!important;line-height:1.5!important}
+ .intro>div{flex-direction:column;align-items:stretch!important;gap:10px!important;justify-content:flex-start!important}
+ .intro>div a{text-align:center;padding:16px 18px!important;font-size:15px!important}
+ .road{height:120px}
+ .truck{transform-origin:left bottom;scale:.62;bottom:18px}
+ #uslugi{padding:56px 18px!important}
+ #uslugi h2{font-size:52px!important;margin-bottom:22px!important}
+ #uslugi .row{padding:18px 4px!important;gap:4px 14px!important}
+ #uslugi .row span{font-size:16px!important;width:auto!important}
+ #uslugi .row h3{font-size:30px!important;flex:1 1 auto!important}
+ #uslugi .row p{font-size:15px!important;flex:1 1 100%!important}
+ #proces{padding:56px 18px!important}
+ #proces>div{grid-template-columns:1fr 1fr!important;gap:26px 14px!important}
+ #proces>div>div:first-child{grid-column:1/-1;padding:0!important}
+ #proces h2{font-size:46px!important}
+ #proces>div>div{padding:4px 0 4px 14px!important}
+ #proces>div>div>div{font-size:40px!important}
+ #proces p{font-size:15px!important}
+ #kontakt{padding:56px 18px 40px!important;gap:26px!important}
+ #kontakt>a{font-size:56px!important}
+ footer{padding:0 18px 28px!important;font-size:12px!important}
+}
+@media (max-width:380px){.hero h1>div,.hero>div>div{font-size:54px!important}#uslugi .row h3{font-size:26px!important}}
 </style>
 
 </head>
@@ -61,20 +95,20 @@ body{margin:0;background:#0B0B0B}a{color:#EDEDED}a:hover{color:#9A9A9A}
 <div style="background: #0B0B0B; color: #F2F2F2; font-family: 'Inter Tight', system-ui, sans-serif; overflow: hidden">
 <header style="max-width: 1260px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
 <div style="font-family: Anton, Oswald, sans-serif; font-size: 30px; letter-spacing: 1px">BAZA<span style="color: #E3261B">/</span>GDN</div>
-<nav style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 14px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase">
+<nav class="mnav" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 14px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase">
 <a href="#uslugi" style="color: #F2F2F2; text-decoration: none">Usługi</a>
 <a href="#proces" style="color: #F2F2F2; text-decoration: none">Proces</a>
 <a href="#kontakt" style="color: #F2F2F2; text-decoration: none">Kontakt</a>
 </nav>
-<div style="display:flex;align-items:center;gap:24px;flex-wrap:wrap"><nav aria-label="Language" style="display:flex;gap:14px;font-size:13px;font-weight:700;letter-spacing:1px"><a href="../pl/" hreflang="pl" lang="pl" aria-current="page" style="color:#F2F2F2;text-decoration:none;border-bottom:2px solid #E3261B;padding-bottom:2px">PL</a><a href="../en/" hreflang="en" lang="en" style="color:#8C8C8C;text-decoration:none">EN</a><a href="../uk/" hreflang="uk" lang="uk" style="color:#8C8C8C;text-decoration:none">UA</a></nav><div style="display: flex; align-items: center; gap: 8px; font-size: 13px; text-transform: uppercase; letter-spacing: 1px"><span style="width: 8px; height: 8px; background: #E3261B; animation: blink 1.2s steps(1) infinite"></span>Plac pracuje</div></div>
+<div class="hdr-r" style="display:flex;align-items:center;gap:24px;flex-wrap:wrap"><nav aria-label="Language" style="display:flex;gap:14px;font-size:13px;font-weight:700;letter-spacing:1px"><a href="../pl/" hreflang="pl" lang="pl" aria-current="page" style="color:#F2F2F2;text-decoration:none;border-bottom:2px solid #E3261B;padding-bottom:2px">PL</a><a href="../en/" hreflang="en" lang="en" style="color:#8C8C8C;text-decoration:none">EN</a><a href="../uk/" hreflang="uk" lang="uk" style="color:#8C8C8C;text-decoration:none">UA</a></nav><div class="st" style="display: flex; align-items: center; gap: 8px; font-size: 13px; text-transform: uppercase; letter-spacing: 1px"><span style="width: 8px; height: 8px; background: #E3261B; animation: blink 1.2s steps(1) infinite"></span>Plac pracuje</div></div>
 </header>
 
-<section style="padding: 40px 0 30px">
+<section class="hero" style="padding: 40px 0 30px">
 <h1 style="margin:0;font-weight:400;overflow: hidden; white-space: nowrap"><div style="display: inline-flex; gap: 40px; font-family: Anton, Oswald, sans-serif; font-size: clamp(90px, 15vw, 210px); line-height: 1; text-transform: uppercase; animation: l 22s linear infinite"><span>Przeładunek</span><span class="ol">kontenerów</span><span>Przeładunek</span><span class="ol">kontenerów</span></div></h1>
 <div style="overflow: hidden; white-space: nowrap"><div style="display: inline-flex; gap: 40px; font-family: Anton, Oswald, sans-serif; font-size: clamp(90px, 15vw, 210px); line-height: 1; text-transform: uppercase; animation: r 26s linear infinite"><span class="ol">Gdańsk</span><span style="color: #E3261B">port → plac → trasa</span><span class="ol">Gdańsk</span><span style="color: #E3261B">port → plac → trasa</span></div></div>
 </section>
 
-<section style="max-width: 1260px; margin: 0 auto; padding: 30px 32px 90px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px; align-items: end">
+<section class="intro" style="max-width: 1260px; margin: 0 auto; padding: 30px 32px 90px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px; align-items: end">
 <p style="margin: 0; font-size: 22px; line-height: 1.5; color: #BDBDBD; max-width: 560px">Z kontenera na ciężarówkę i z ciężarówki do kontenera. Odbiór z Baltic Hub, GCT i BCT. Zdjęcia i dokumenty z każdego przeładunku.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: flex-end">
 <a class="btn" href="#kontakt" style="background: #EDEDED; color: #0B0B0B; text-decoration: none; font-weight: 700; padding: 20px 34px; font-size: 17px; text-transform: uppercase; letter-spacing: 1px">Wyceń przeładunek</a>
