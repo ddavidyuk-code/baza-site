@@ -34,23 +34,23 @@ body{margin:0;background:#0B0B0B}a{color:#EDEDED}a:hover{color:#9A9A9A}
 @keyframes drive{from{transform:translateX(-440px)}to{transform:translateX(1400px)}}
 @media (min-width:1361px){@keyframes drive{from{transform:translateX(-440px)}to{transform:translateX(calc(100vw + 40px))}}}
 @keyframes spin{to{transform:rotate(360deg)}}
-.pr4{max-width:1260px;margin:0 auto}
-.pr4-h{margin:0 0 40px;font-size:clamp(56px,7vw,96px);line-height:.95;text-transform:uppercase;font-weight:400;white-space:nowrap}
-.pr4-g{display:grid;grid-template-columns:minmax(200px,36%) 1fr;gap:40px}
-.pr4-big{position:sticky;top:14vh;height:max-content}
-.pr4-k{font-size:13px;letter-spacing:3px;color:#9FB0CC;font-weight:700;text-transform:uppercase}
-.pr4-num{font-size:clamp(160px,20vw,280px);line-height:.85;color:#E3261B}
-.pr4-num small{font-size:.22em;color:#9FB0CC;margin-left:.08em}
-.pr4-num span{display:inline-block;transition:transform .3s,opacity .3s}
-.pr4-num span.sw{transform:translateY(14px);opacity:0}
-.pr4-list{list-style:none;margin:0;padding:0}
-.pr4-st{min-height:40vh;display:flex;flex-direction:column;justify-content:center;border-top:2px solid #2B3E61;transition:opacity .4s}
-.pr4-st:last-child{border-bottom:2px solid #2B3E61}
-.pr4.js .pr4-st{opacity:.3}.pr4.js .pr4-st.on{opacity:1}
-.pr4-lbl{font-size:13px;letter-spacing:3px;color:#9FB0CC;font-weight:700;text-transform:uppercase}
-.pr4-lbl span{color:#E3261B;letter-spacing:1px;font-size:18px}
-.pr4-st p{margin:10px 0 0;font-size:clamp(24px,2.6vw,36px);line-height:1.3;font-weight:600;max-width:560px}
-@media (prefers-reduced-motion:reduce){.pr4.js .pr4-st{opacity:1}.pr4-num span{transition:none}}
+.yd3{max-width:1260px;margin:0 auto}
+.yd3-h{margin:0 0 30px;font-size:clamp(56px,7vw,96px);line-height:.95;text-transform:uppercase;font-weight:400;white-space:nowrap}
+.yd3-yard{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:end;padding-top:40px;border-bottom:10px solid #26344F}
+.yd3-box{position:relative;padding:20px 18px 24px;min-height:240px;color:#F2F2F2}
+.yd3-box:nth-child(1){background:repeating-linear-gradient(90deg,#EDEDED 0 14px,#CFCFCF 14px 18px);color:#0B0B0B}
+.yd3-box:nth-child(2){background:repeating-linear-gradient(90deg,#7C7C7C 0 14px,#666666 14px 18px)}
+.yd3-box:nth-child(3){background:repeating-linear-gradient(90deg,#E3261B 0 14px,#B81C13 14px 18px)}
+.yd3-box:nth-child(4){background:repeating-linear-gradient(90deg,#2A4A80 0 14px,#1F3A66 14px 18px)}
+.yd3-box::before{content:"";position:absolute;left:50%;bottom:100%;width:2px;height:0;background:#9FB0CC;transition:height .35s cubic-bezier(.2,.7,.2,1)}
+.yd3-box>*{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.yd3-box{transition:translate .35s cubic-bezier(.2,.7,.2,1)}
+.yd3-box:hover{translate:0 -26px}
+.yd3-box:hover::before{height:26px}
+.yd3-code{font-size:11px;letter-spacing:2px;font-weight:700;opacity:.85}
+.yd3-n{font-size:76px;line-height:1;margin:8px 0 14px}
+.yd3-pl{background:#F2F2F2;color:#0B0B0B;font-size:17px;line-height:1.45;font-weight:600;padding:12px 14px;box-shadow:5px 5px 0 rgba(0,0,0,.45)}
+@media (prefers-reduced-motion:reduce){.yd3-box,.yd3-box::before{transition:none}}
 .map6{border:2px solid #F2F2F2}
 .map6-prev{position:relative;display:block;width:100%;height:clamp(260px,32vw,400px);padding:0;border:0;background:#121212;cursor:pointer;overflow:hidden;font:inherit;color:#F2F2F2}
 .map6-prev svg{position:absolute;inset:0;width:100%;height:100%}
@@ -121,15 +121,12 @@ body{margin:0;background:#0B0B0B}a{color:#EDEDED}a:hover{color:#9A9A9A}
  #uslugi .row h3{font-size:30px!important;flex:1 1 auto!important}
  #uslugi .row p{font-size:15px!important;flex:1 1 100%!important}
  #proces{padding:56px 18px!important}
- .pr4-h{font-size:13vw;margin-bottom:28px}
- .pr4-g{grid-template-columns:68px 1fr;gap:14px}
- .pr4-big{top:16vh}
- .pr4-num{font-size:88px}
- .pr4-num small{display:block;font-size:20px;margin:4px 0 0}
- .pr4-k{font-size:10px;letter-spacing:1px}
- .pr4-st{min-height:32vh}
- .pr4-lbl{font-size:11px;letter-spacing:2px}
- .pr4-st p{font-size:20px}
+ .yd3-h{font-size:13vw;margin-bottom:8px}
+ .yd3-yard{grid-template-columns:1fr 1fr;gap:12px;padding-top:24px}
+ .yd3-box{min-height:200px;padding:14px 12px 16px}
+ .yd3-n{font-size:50px;margin:6px 0 10px}
+ .yd3-pl{font-size:14px;padding:9px 10px;box-shadow:4px 4px 0 rgba(0,0,0,.45)}
+ .yd3-code{font-size:10px;letter-spacing:1px}
  #kontakt{padding:56px 18px 40px!important;gap:26px!important}
  .ctr6{padding:20px 16px 26px;border-bottom-width:10px;margin-bottom:26px}
  .c6pl{font-size:min(10.4vw,52px);padding:10px 14px;box-shadow:6px 6px 0 #0B0B0B}
@@ -208,19 +205,15 @@ body{margin:0;background:#0B0B0B}a{color:#EDEDED}a:hover{color:#9A9A9A}
 </section>
 
 <section id="proces" style="background: #0E2240; color: #F2F2F2; padding: 110px 32px">
-<div class="pr4">
-<h2 class="rv pr4-h" style="font-family: Anton, Oswald, sans-serif">4 steps</h2>
-<div class="pr4-g">
-<div class="pr4-big" aria-hidden="true"><div class="pr4-k">Step</div><div class="pr4-num" style="font-family: Anton, Oswald, sans-serif"><span id="pr4n">1</span><small>/4</small></div></div>
-<ol class="pr4-list">
-<li class="pr4-st"><div class="pr4-lbl"><span style="font-family: Anton, Oswald, sans-serif">01</span> · Documents</div><p>You send the container number and documents.</p></li>
-<li class="pr4-st"><div class="pr4-lbl"><span style="font-family: Anton, Oswald, sans-serif">02</span> · Port</div><p>We check holds and T1 and pick up from the port.</p></li>
-<li class="pr4-st"><div class="pr4-lbl"><span style="font-family: Anton, Oswald, sans-serif">03</span> · Yard</div><p>Transloading with photos of the seal and cargo.</p></li>
-<li class="pr4-st"><div class="pr4-lbl"><span style="font-family: Anton, Oswald, sans-serif">04</span> · Road</div><p>CMR, report, status — the truck is on its way.</p></li>
-</ol>
+<div class="yd3">
+<h2 class="rv yd3-h" style="font-family: Anton, Oswald, sans-serif">4 steps</h2>
+<div class="yd3-yard">
+<div class="rv yd3-box"><div class="yd3-code">STEP 01 · 20'</div><div class="yd3-n" style="font-family: Anton, Oswald, sans-serif">1</div><div class="yd3-pl">You send the container number and documents.</div></div>
+<div class="rv yd3-box"><div class="yd3-code">STEP 02 · 20'</div><div class="yd3-n" style="font-family: Anton, Oswald, sans-serif">2</div><div class="yd3-pl">We check holds and T1 and pick up from the port.</div></div>
+<div class="rv yd3-box"><div class="yd3-code">STEP 03 · 40'</div><div class="yd3-n" style="font-family: Anton, Oswald, sans-serif">3</div><div class="yd3-pl">Transloading with photos of the seal and cargo.</div></div>
+<div class="rv yd3-box"><div class="yd3-code">STEP 04 · 40'</div><div class="yd3-n" style="font-family: Anton, Oswald, sans-serif">4</div><div class="yd3-pl">CMR, report, status — the truck is on its way.</div></div>
 </div>
 </div>
-<script>(function(){var w=document.querySelector(".pr4"),n=document.getElementById("pr4n"),ls=w.querySelectorAll(".pr4-st"),c=-1,q=0;w.classList.add("js");function t(){q=0;var h=innerHeight,k=0;ls.forEach(function(s,i){if(s.getBoundingClientRect().top<h*.55)k=i});if(k===c)return;c=k;ls.forEach(function(s,i){s.classList.toggle("on",i===k)});n.classList.add("sw");setTimeout(function(){n.textContent=k+1;n.classList.remove("sw")},150)}addEventListener("scroll",function(){if(!q){q=1;requestAnimationFrame(t)}},{passive:true});addEventListener("resize",t);t()})();</script>
 </section>
 
 <section id="kontakt" style="max-width: 1260px; margin: 0 auto; padding: 110px 32px 70px; display: flex; flex-direction: column; gap: 40px">
