@@ -34,6 +34,23 @@ body{margin:0;background:#0B0B0B}a{color:#EDEDED}a:hover{color:#9A9A9A}
 @keyframes drive{from{transform:translateX(-440px)}to{transform:translateX(1400px)}}
 @media (min-width:1361px){@keyframes drive{from{transform:translateX(-440px)}to{transform:translateX(calc(100vw + 40px))}}}
 @keyframes spin{to{transform:rotate(360deg)}}
+.pr4{max-width:1260px;margin:0 auto}
+.pr4-h{margin:0 0 40px;font-size:clamp(56px,7vw,96px);line-height:.95;text-transform:uppercase;font-weight:400;white-space:nowrap}
+.pr4-g{display:grid;grid-template-columns:minmax(200px,36%) 1fr;gap:40px}
+.pr4-big{position:sticky;top:14vh;height:max-content}
+.pr4-k{font-size:13px;letter-spacing:3px;color:#9FB0CC;font-weight:700;text-transform:uppercase}
+.pr4-num{font-size:clamp(160px,20vw,280px);line-height:.85;color:#E3261B}
+.pr4-num small{font-size:.22em;color:#9FB0CC;margin-left:.08em}
+.pr4-num span{display:inline-block;transition:transform .3s,opacity .3s}
+.pr4-num span.sw{transform:translateY(14px);opacity:0}
+.pr4-list{list-style:none;margin:0;padding:0}
+.pr4-st{min-height:40vh;display:flex;flex-direction:column;justify-content:center;border-top:2px solid #2B3E61;transition:opacity .4s}
+.pr4-st:last-child{border-bottom:2px solid #2B3E61}
+.pr4.js .pr4-st{opacity:.3}.pr4.js .pr4-st.on{opacity:1}
+.pr4-lbl{font-size:13px;letter-spacing:3px;color:#9FB0CC;font-weight:700;text-transform:uppercase}
+.pr4-lbl span{color:#E3261B;letter-spacing:1px;font-size:18px}
+.pr4-st p{margin:10px 0 0;font-size:clamp(24px,2.6vw,36px);line-height:1.3;font-weight:600;max-width:560px}
+@media (prefers-reduced-motion:reduce){.pr4.js .pr4-st{opacity:1}.pr4-num span{transition:none}}
 .map6{border:2px solid #F2F2F2}
 .map6-prev{position:relative;display:block;width:100%;height:clamp(260px,32vw,400px);padding:0;border:0;background:#121212;cursor:pointer;overflow:hidden;font:inherit;color:#F2F2F2}
 .map6-prev svg{position:absolute;inset:0;width:100%;height:100%}
@@ -104,12 +121,15 @@ body{margin:0;background:#0B0B0B}a{color:#EDEDED}a:hover{color:#9A9A9A}
  #uslugi .row h3{font-size:30px!important;flex:1 1 auto!important}
  #uslugi .row p{font-size:15px!important;flex:1 1 100%!important}
  #proces{padding:56px 18px!important}
- #proces>div{grid-template-columns:1fr 1fr!important;gap:26px 14px!important}
- #proces>div>div:first-child{grid-column:1/-1;padding:0!important}
- #proces h2{font-size:46px!important}
- #proces>div>div{padding:4px 0 4px 14px!important}
- #proces>div>div>div{font-size:40px!important}
- #proces p{font-size:15px!important}
+ .pr4-h{font-size:13vw;margin-bottom:28px}
+ .pr4-g{grid-template-columns:68px 1fr;gap:14px}
+ .pr4-big{top:16vh}
+ .pr4-num{font-size:88px}
+ .pr4-num small{display:block;font-size:20px;margin:4px 0 0}
+ .pr4-k{font-size:10px;letter-spacing:1px}
+ .pr4-st{min-height:32vh}
+ .pr4-lbl{font-size:11px;letter-spacing:2px}
+ .pr4-st p{font-size:20px}
  #kontakt{padding:56px 18px 40px!important;gap:26px!important}
  .ctr6{padding:20px 16px 26px;border-bottom-width:10px;margin-bottom:26px}
  .c6pl{font-size:min(10.4vw,52px);padding:10px 14px;box-shadow:6px 6px 0 #0B0B0B}
@@ -131,7 +151,7 @@ body{margin:0;background:#0B0B0B}a{color:#EDEDED}a:hover{color:#9A9A9A}
 <body>
 
 
-<div style="background: #0B0B0B; color: #F2F2F2; font-family: 'Inter Tight', system-ui, sans-serif; overflow: hidden">
+<div style="background: #0B0B0B; color: #F2F2F2; font-family: 'Inter Tight', system-ui, sans-serif; overflow: hidden; overflow: clip">
 <header style="max-width: 1260px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
 <div style="font-family: Anton, Oswald, sans-serif; font-size: 30px; letter-spacing: 1px">BAZA<span style="color: #E3261B">/</span>GDN</div>
 <nav class="mnav" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 14px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase">
@@ -188,13 +208,19 @@ body{margin:0;background:#0B0B0B}a{color:#EDEDED}a:hover{color:#9A9A9A}
 </section>
 
 <section id="proces" style="background: #0E2240; color: #F2F2F2; padding: 110px 32px">
-<div style="max-width: 1260px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 0">
-<div class="rv" style="padding: 0 24px 0 0"><h2 style="margin: 0; font-family: Anton, Oswald, sans-serif; font-size: 80px; line-height: .9; text-transform: uppercase">4<br>kroki</h2></div>
-<div class="rv" style="padding: 8px 24px; border-left: 2px solid #E3261B"><div style="font-family: Anton, Oswald, sans-serif; font-size: 64px">1</div><p style="margin: 8px 0 0; font-size: 18px; line-height: 1.5; font-weight: 500">Wysyłasz numer kontenera i dokumenty.</p></div>
-<div class="rv" style="padding: 8px 24px; border-left: 2px solid #E3261B"><div style="font-family: Anton, Oswald, sans-serif; font-size: 64px">2</div><p style="margin: 8px 0 0; font-size: 18px; line-height: 1.5; font-weight: 500">Sprawdzamy blokady i T1, odbieramy z portu.</p></div>
-<div class="rv" style="padding: 8px 24px; border-left: 2px solid #E3261B"><div style="font-family: Anton, Oswald, sans-serif; font-size: 64px">3</div><p style="margin: 8px 0 0; font-size: 18px; line-height: 1.5; font-weight: 500">Przeładunek ze zdjęciami plomby i ładunku.</p></div>
-<div class="rv" style="padding: 8px 24px; border-left: 2px solid #E3261B"><div style="font-family: Anton, Oswald, sans-serif; font-size: 64px">4</div><p style="margin: 8px 0 0; font-size: 18px; line-height: 1.5; font-weight: 500">CMR, protokół, status — auto rusza.</p></div>
+<div class="pr4">
+<h2 class="rv pr4-h" style="font-family: Anton, Oswald, sans-serif">4 kroki</h2>
+<div class="pr4-g">
+<div class="pr4-big" aria-hidden="true"><div class="pr4-k">Krok</div><div class="pr4-num" style="font-family: Anton, Oswald, sans-serif"><span id="pr4n">1</span><small>/4</small></div></div>
+<ol class="pr4-list">
+<li class="pr4-st"><div class="pr4-lbl"><span style="font-family: Anton, Oswald, sans-serif">01</span> · Dokumenty</div><p>Wysyłasz numer kontenera i dokumenty.</p></li>
+<li class="pr4-st"><div class="pr4-lbl"><span style="font-family: Anton, Oswald, sans-serif">02</span> · Port</div><p>Sprawdzamy blokady i T1, odbieramy z portu.</p></li>
+<li class="pr4-st"><div class="pr4-lbl"><span style="font-family: Anton, Oswald, sans-serif">03</span> · Plac</div><p>Przeładunek ze zdjęciami plomby i ładunku.</p></li>
+<li class="pr4-st"><div class="pr4-lbl"><span style="font-family: Anton, Oswald, sans-serif">04</span> · Trasa</div><p>CMR, protokół, status — auto rusza.</p></li>
+</ol>
 </div>
+</div>
+<script>(function(){var w=document.querySelector(".pr4"),n=document.getElementById("pr4n"),ls=w.querySelectorAll(".pr4-st"),c=-1,q=0;w.classList.add("js");function t(){q=0;var h=innerHeight,k=0;ls.forEach(function(s,i){if(s.getBoundingClientRect().top<h*.55)k=i});if(k===c)return;c=k;ls.forEach(function(s,i){s.classList.toggle("on",i===k)});n.classList.add("sw");setTimeout(function(){n.textContent=k+1;n.classList.remove("sw")},150)}addEventListener("scroll",function(){if(!q){q=1;requestAnimationFrame(t)}},{passive:true});addEventListener("resize",t);t()})();</script>
 </section>
 
 <section id="kontakt" style="max-width: 1260px; margin: 0 auto; padding: 110px 32px 70px; display: flex; flex-direction: column; gap: 40px">
