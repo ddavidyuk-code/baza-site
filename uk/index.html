@@ -34,6 +34,17 @@ body{margin:0;background:#0B0B0B}a{color:#EDEDED}a:hover{color:#9A9A9A}
 @keyframes drive{from{transform:translateX(-440px)}to{transform:translateX(1400px)}}
 @media (min-width:1361px){@keyframes drive{from{transform:translateX(-440px)}to{transform:translateX(calc(100vw + 40px))}}}
 @keyframes spin{to{transform:rotate(360deg)}}
+.sv1-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.sv1-c{position:relative;border:2px solid #2A2A2A;padding:24px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;transition:background .3s,border-color .3s}
+.sv1-i{width:80px;height:80px;color:#E3261B;transition:color .3s,transform .4s}
+.sv1-n{position:absolute;top:18px;right:20px;font-size:15px;color:#666;transition:color .3s}
+.sv1-h{margin:18px 0 8px;font-size:clamp(28px,2.6vw,36px);font-weight:400;text-transform:uppercase;line-height:1.05;overflow-wrap:anywhere}
+.sv1-c p{margin:0;color:#BDBDBD;font-size:16px;line-height:1.45;transition:color .3s}
+.sv1-c:hover{background:#E3261B;border-color:#E3261B}
+.sv1-c:hover .sv1-i{color:#0B0B0B;transform:translateY(-4px)}
+.sv1-c:hover p,.sv1-c:hover .sv1-n{color:#fff}
+@media (max-width:1000px){.sv1-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.sv1-c,.sv1-i{transition:none}}
 .yd3{max-width:1260px;margin:0 auto}
 .yd3-h{margin:0 0 30px;font-size:clamp(56px,7vw,96px);line-height:.95;text-transform:uppercase;font-weight:400;white-space:nowrap}
 .yd3-yard{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:end;padding-top:40px;border-bottom:10px solid #26344F}
@@ -117,10 +128,12 @@ body{margin:0;background:#0B0B0B}a{color:#EDEDED}a:hover{color:#9A9A9A}
  @keyframes drivem{from{transform:translateX(-480px)}to{transform:translateX(1420px)}}
  #uslugi{padding:56px 18px!important}
  #uslugi h2{font-size:52px!important;margin-bottom:22px!important}
- #uslugi .row{padding:18px 4px!important;gap:4px 14px!important}
- #uslugi .row span{font-size:16px!important;width:auto!important}
- #uslugi .row h3{font-size:30px!important;flex:1 1 auto!important}
- #uslugi .row p{font-size:15px!important;flex:1 1 100%!important}
+ .sv1-g{gap:12px}
+ .sv1-c{min-height:220px;padding:16px}
+ .sv1-i{width:54px;height:54px}
+ .sv1-h{font-size:22px;margin-top:14px}
+ .sv1-c p{font-size:14px}
+ .sv1-n{top:14px;right:14px;font-size:13px}
  #proces{padding:56px 18px!important}
  .yd3-h{font-size:13vw;margin-bottom:8px}
  .yd3-yard{grid-template-columns:1fr 1fr;gap:12px;padding-top:24px}
@@ -197,11 +210,12 @@ body{margin:0;background:#0B0B0B}a{color:#EDEDED}a:hover{color:#9A9A9A}
 
 <section id="uslugi" style="max-width: 1260px; margin: 0 auto; padding: 110px 32px">
 <h2 class="rv" style="margin: 0 0 40px; font-family: Anton, Oswald, sans-serif; font-size: clamp(56px, 8vw, 110px); line-height: .95; text-transform: uppercase">Що <span class="ol">робимо</span></h2>
-<div style="border-top: 2px solid #F2F2F2">
-<div class="row rv" style="display: flex; flex-wrap: wrap; gap: 12px 40px; align-items: baseline; padding: 30px 16px; border-bottom: 2px solid #2A2A2A"><span style="font-family: Anton, Oswald, sans-serif; font-size: 22px; width: 60px">01</span><h3 style="margin: 0; flex: 1 1 320px; font-family: Anton, Oswald, sans-serif; font-size: 48px; text-transform: uppercase; font-weight: 400">Палетне</h3><p style="margin: 0; flex: 1 1 280px; font-size: 18px; color: #BDBDBD">Палети навантажувачем — найшвидше.</p></div>
-<div class="row rv" style="display: flex; flex-wrap: wrap; gap: 12px 40px; align-items: baseline; padding: 30px 16px; border-bottom: 2px solid #2A2A2A"><span style="font-family: Anton, Oswald, sans-serif; font-size: 22px; width: 60px">02</span><h3 style="margin: 0; flex: 1 1 320px; font-family: Anton, Oswald, sans-serif; font-size: 48px; text-transform: uppercase; font-weight: 400">Ручне</h3><p style="margin: 0; flex: 1 1 280px; font-size: 18px; color: #BDBDBD">Коробки та вантаж навалом — бригадою.</p></div>
-<div class="row rv" style="display: flex; flex-wrap: wrap; gap: 12px 40px; align-items: baseline; padding: 30px 16px; border-bottom: 2px solid #2A2A2A"><span style="font-family: Anton, Oswald, sans-serif; font-size: 22px; width: 60px">03</span><h3 style="margin: 0; flex: 1 1 320px; font-family: Anton, Oswald, sans-serif; font-size: 48px; text-transform: uppercase; font-weight: 400">Нестандартне</h3><p style="margin: 0; flex: 1 1 280px; font-size: 18px; color: #BDBDBD">Мікс і негабарит — індивідуальний розрахунок.</p></div>
-<div class="row rv" style="display: flex; flex-wrap: wrap; gap: 12px 40px; align-items: baseline; padding: 30px 16px; border-bottom: 2px solid #2A2A2A"><span style="font-family: Anton, Oswald, sans-serif; font-size: 22px; width: 60px">04</span><h3 style="margin: 0; flex: 1 1 320px; font-family: Anton, Oswald, sans-serif; font-size: 48px; text-transform: uppercase; font-weight: 400">Транспорт</h3><p style="margin: 0; flex: 1 1 280px; font-size: 18px; color: #BDBDBD">Baltic Hub, GCT, BCT і повернення порожніх у депо.</p></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="sv-pal" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"><rect x="10" y="12" width="20" height="18"/><rect x="34" y="12" width="20" height="18"/><rect x="22" y="30" width="20" height="16"/><path d="M6 46h52M6 52h52M10 46v6M32 46v6M54 46v6"/></symbol><symbol id="sv-box" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"><path d="M8 24l14-8 14 8-14 8z"/><path d="M8 24v16l14 8V32M36 24v16l-14 8"/><path d="M30 14l14-8 14 8-14 8z"/><path d="M30 14v8M58 14v16l-14 8v-8"/><path d="M44 22v8"/></symbol><symbol id="sv-ovr" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><rect x="14" y="20" width="36" height="28"/><path d="M14 20l36 28M50 20L14 48"/><path d="M4 34h6M54 34h6M6 30l-3 4 3 4M58 30l3 4-3 4M32 6v8M28 9l4-4 4 4"/></symbol><symbol id="sv-trk" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"><rect x="4" y="16" width="36" height="26"/><path d="M40 24h11l9 10v8H40z"/><path d="M46 24v10h14"/><circle cx="14" cy="46" r="5"/><circle cx="48" cy="46" r="5"/><path d="M4 42h5M19 42h24M53 42h7"/></symbol></svg>
+<div class="sv1-g">
+<div class="rv sv1-c"><span class="sv1-n" style="font-family: Anton, Oswald, sans-serif">01</span><svg class="sv1-i" aria-hidden="true"><use href="#sv-pal"/></svg><div><h3 class="sv1-h" style="font-family: Anton, Oswald, sans-serif">Палетне</h3><p>Палети навантажувачем — найшвидше.</p></div></div>
+<div class="rv sv1-c"><span class="sv1-n" style="font-family: Anton, Oswald, sans-serif">02</span><svg class="sv1-i" aria-hidden="true"><use href="#sv-box"/></svg><div><h3 class="sv1-h" style="font-family: Anton, Oswald, sans-serif">Ручне</h3><p>Коробки та вантаж навалом — бригадою.</p></div></div>
+<div class="rv sv1-c"><span class="sv1-n" style="font-family: Anton, Oswald, sans-serif">03</span><svg class="sv1-i" aria-hidden="true"><use href="#sv-ovr"/></svg><div><h3 class="sv1-h" style="font-family: Anton, Oswald, sans-serif">Нестандартне</h3><p>Мікс і негабарит — індивідуальний розрахунок.</p></div></div>
+<div class="rv sv1-c"><span class="sv1-n" style="font-family: Anton, Oswald, sans-serif">04</span><svg class="sv1-i" aria-hidden="true"><use href="#sv-trk"/></svg><div><h3 class="sv1-h" style="font-family: Anton, Oswald, sans-serif">Транспорт</h3><p>Baltic Hub, GCT, BCT і повернення порожніх у депо.</p></div></div>
 </div>
 </section>
 
