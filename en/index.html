@@ -67,7 +67,12 @@ body{margin:0;background:#0B0B0B}a{color:#EDEDED}a:hover{color:#9A9A9A}
  .intro>div{flex-direction:column;align-items:stretch!important;gap:10px!important;justify-content:flex-start!important}
  .intro>div a{text-align:center;padding:16px 18px!important;font-size:15px!important}
  .road{height:120px}
- .truck{transform-origin:left bottom;scale:.62;bottom:18px}
+ .truck{transform-origin:left bottom;scale:.62;bottom:18px;animation-name:drivem!important;animation-duration:16s!important}
+ .road .truck:nth-child(2){animation-delay:0s!important}
+ .road .truck:nth-child(3){animation-delay:-4s!important}
+ .road .truck:nth-child(4){animation-delay:-8s!important}
+ .road .truck:nth-child(5){animation-delay:-12s!important}
+ @keyframes drivem{from{transform:translateX(-480px)}to{transform:translateX(1420px)}}
  #uslugi{padding:56px 18px!important}
  #uslugi h2{font-size:52px!important;margin-bottom:22px!important}
  #uslugi .row{padding:18px 4px!important;gap:4px 14px!important}
